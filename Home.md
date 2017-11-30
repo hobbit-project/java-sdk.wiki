@@ -10,7 +10,7 @@ Technically the SDK is focused on the orchestration of docker images/containers 
 
 # Installation
 1) Make sure that docker (version 17 and higher) is installed on your system 
-(Otherwise install it by the following command: `sudo curl -sSL https://get.docker.com/ | sh`”
+(Otherwise install it by the following command: `sudo curl -sSL https://get.docker.com/ | sh`
 2) Clone the repository and install its artifacts to the local maven repository:
 `mnv install -DskipTests=true`
 3) Include the following dependency into your pom-file:
