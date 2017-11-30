@@ -1,6 +1,4 @@
 # HOBBIT JAVA SDK
-
-## Overview
 The proposed SDK was is targeted to make the design and development of HOBBIT-compatible components easier and to execute them locally without having a running HOBBIT-platform instance. More details about the [HOBBIT platform](https://github.com/hobbit-project/platform) and the HOBBIT project can be found [here](https://project-hobbit.eu/). 
 
 The SDK helps platform users with the following tasks:
@@ -10,7 +8,7 @@ The SDK helps platform users with the following tasks:
 
 Technically the SDK is focused on the orchestration of docker images/containers for all the required components. Basic implementations of hobbit-related components (described here) are also included into SDK to demonstrate how the local debugging process may be organized. As a result users may execute and debug their systems/benchmarks either “as is” (and hit the breakpoints in the code) or being packed into docker containers (the same manner as components will be operated by the online platform). The SDK provides users with internal log messages from the containers, which make the debugging process more effective and less error-prone. 
 
-## Installation
+# Installation
 1) Make sure that docker (version 17 and higher) is installed on your system 
 (Otherwise install it by the following command: `sudo curl -sSL https://get.docker.com/ | sh`”
 2) Clone the repository and install its artifacts to the local maven repository:
@@ -27,13 +25,12 @@ Technically the SDK is focused on the orchestration of docker images/containers 
 
 `</dependency>`
 
-
-## Usage
+# Usage
 The SDK provides a basis for tests creation for your HOBBIT-related components. You may just copy the contents of “ExampleBenchmarkTest.java” to your project and use it as a starting point. Replace the components in the pipeline by your own to debug your benchmark or benchmarking system.  SDK offers developers to consequently pass these the following steps for their code:
 * Test/Debug the components in non-dockerized mode
 * Test/Debug the components in dockerized mode
 * Upload images to the online platform
 
-## Support & Feedback
+# Support & Feedback
 Feel free to ask your questions and suggestions under the Issues tab. 
 Also feel free to put feedback about benchmarks and systems, for which SDK have been helpful. 
