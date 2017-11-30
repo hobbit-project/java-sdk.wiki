@@ -1,10 +1,10 @@
-Then your HOBBIT-related components (benchmarks and systems) pass the non-dockerized tests you may start to debug them in dockerized mode. When all your components show an expected behavior in dockerized mode, images may be uploaded to the online platform. 
+Then your HOBBIT-related components (benchmarks and systems) pass the [non-dockerized tests](https://github.com/hobbit-project/java-sdk/wiki/Test-the-components-in-non-dockerized-mode) you may start to debug them in dockerized mode. When all your components show an expected behavior in dockerized mode, images may be uploaded to the online platform. 
 
 Before debugging your components please check the following:
 1. Dockerizer builders for your components are implemented
 1. Dockerizers of components are submitted to the SKD’s components executor
 
-See ExampleBenchmarkTest.java as an example for the described operations. 
+See [ExampleBenchmarkTest.java](https://github.com/hobbit-project/java-sdk/blob/master/src/test/java/com/agtinternational/hobbit/sdk/ExampleBenchmarkTest.java) as an example for the described operations. 
 
 _**Notice:**_ Whenthe SDK builds images from specified docker builders it uses the compiled jar-files from the directory (target by default) as it was specified in template (see BuildBasedDockersBuilder.java). Make sure, that jars are packaged (mvn package) and contain actual code including all the required dependencies (“fat” jars). For packaging “fat” jars please use the shade plugin.
  
