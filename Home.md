@@ -15,19 +15,23 @@ Technically the SDK is focused on the orchestration of docker images/containers 
 2) Clone the repository and install its artifacts to the local maven repository:
 `mnv install -DskipTests=true`
 3) Include the following dependency into your pom-file:
-'
-<dependency>
-<groupId>com.agtinternational.hobbit</groupId>
-<artifactId>hobbit-java-sdk</artifactId>
-<version>1.0</version>
-</dependency>
-'
+
+`<dependency>`
+
+`<groupId>com.agtinternational.hobbit</groupId>`
+
+`<artifactId>hobbit-java-sdk</artifactId>`
+
+`<version>1.0</version>`
+
+`</dependency>`
+
 
 # Usage
 The SDK provides a basis for tests creation for your HOBBIT-related components. You may just copy the contents of “ExampleBenchmarkTest.java” to your project and use it as a starting point. Replace the components in the pipeline by your own to debug your benchmark or benchmarking system.  SDK offers developers to consequently pass these the following steps for their code:
-Test/Debug the components in non-dockerized mode
-Test/Debug the components in dockerized mode
-Upload images to the online platform
+* Test/Debug the components in non-dockerized mode
+* Test/Debug the components in dockerized mode
+* Upload images to the online platform
 
 # Support & Feedback
 Feel free to ask your questions and suggestions under the Issues tab. 
