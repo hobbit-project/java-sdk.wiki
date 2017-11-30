@@ -1,5 +1,7 @@
 # Overview
-The proposed SDK was is targeted to make the design and development of HOBBIT-compatible components easier and to execute them locally without having a running HOBBIT-platform instance. More details about the HOBBIT platform and the HOBBIT project can be found here. 
+The proposed SDK was is targeted to make the design and development of HOBBIT-compatible components easier and to execute them locally without having a running HOBBIT-platform instance. More details about the [HOBBIT platform](https://github.com/hobbit-project/platform) and the HOBBIT project can be found [here](https://project-hobbit.eu/). 
+
+
 The SDK helps platform users with the following tasks:
 * Design systems for benchmarking and debug them within a particular benchmark
 * Design a benchmark and debug the interactions between its components
@@ -13,11 +15,12 @@ Technically the SDK is focused on the orchestration of docker images/containers 
 2) Clone the repository and install its artifacts to the local maven repository:
 `mnv install -DskipTests=true`
 3) Include the following dependency into your pom-file:
-`<dependency>`
-     `<groupId>com.agtinternational.hobbit</groupId>`
-    `<artifactId>hobbit-java-sdk</artifactId>`
-    `<version>1.0</version>`
-`</dependency>`
+
+`<dependency>
+<groupId>com.agtinternational.hobbit</groupId>
+<artifactId>hobbit-java-sdk</artifactId>
+<version>1.0</version>
+</dependency>`
 
 # Usage
 The SDK provides a basis for tests creation for your HOBBIT-related components. You may just copy the contents of “ExampleBenchmarkTest.java” to your project and use it as a starting point. Replace the components in the pipeline by your own to debug your benchmark or benchmarking system.  SDK offers developers to consequently pass these the following steps for their code:
