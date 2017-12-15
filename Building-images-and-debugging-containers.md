@@ -2,9 +2,9 @@ If your components demonstrate the expected behavior [being executed as java cod
 
 The SDK offers you automatic images building, containers execution and log reading functionalities in order to make the debugging process less error-prone and time consuming. 
 
-See [ExampleBenchmarkTest.java](https://github.com/hobbit-project/java-sdk/blob/master/src/test/java/org/hobbit/sdk/ExampleBenchmarkTest.java) as an example for the described operations. 
+Please look at code example [ExampleBenchmarkTest.java](https://github.com/hobbit-project/java-sdk/blob/master/src/test/java/org/hobbit/sdk/ExampleBenchmarkTest.java). 
 
-Here is the brief description of the procedure:
+Here is the brief description of the debugging procedure:
 
 1. **Implement dockerBuilders for your components.** You can fully reuse the existing DockersBuilders. The only thing you should do is to check/modify project-specific information, which will be shared for all your docker images. See the [DummyDockersBuilder](https://github.com/hobbit-project/java-sdk/blob/master/src/main/java/org/hobbit/sdk/examples/dummybenchmark/docker/DummyDockersBuilder.java) as an example. This builder (specified for your project) will be used as an argument for all the [predefined dockerizerBuilders](https://github.com/hobbit-project/java-sdk/tree/master/src/main/java/org/hobbit/sdk/docker/builders), which you may [reuse without any modifications](https://github.com/hobbit-project/java-sdk/blob/16e05191430941007db6f7343301e4804a868d42/src/test/java/org/hobbit/sdk/ExampleBenchmarkTest.java#L73). 
 
