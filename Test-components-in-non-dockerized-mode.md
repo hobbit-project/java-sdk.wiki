@@ -9,4 +9,4 @@ Here is the brief description of pipeline:
 1. Benchmark and system [are submitted](https://github.com/hobbit-project/java-sdk/blob/16e05191430941007db6f7343301e4804a868d42/src/test/java/org/hobbit/sdk/ExampleBenchmarkTest.java#L117) to components executor
 1. Internal components of the benchmark (dataGenerator, taskGenerator, evalStorage, evalModule) [are submitted](https://github.com/hobbit-project/java-sdk/blob/16e05191430941007db6f7343301e4804a868d42/src/test/java/org/hobbit/sdk/ExampleBenchmarkTest.java#L89) to StartStopContainersReaction (in case if source codes of the benchmark are debugging). 
 
-Once you have finished with non-dockerized debugging, then it is time to proceed to [docker images creation debugging in dockerized mode](https://github.com/hobbit-project/java-sdk/wiki/Test-the-components-in-dockerized-mode). 
+Once you have finished with non-dockerized debugging, then it is time to proceed to [docker images creation and debugging them in dockerized mode](https://github.com/hobbit-project/java-sdk/wiki/Test-the-components-in-dockerized-mode). 
