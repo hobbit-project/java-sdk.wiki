@@ -2,7 +2,7 @@ If your components demonstrate the expected behavior [being executed as java cod
 
 The SDK offers you automatic images building, containers execution and log reading functionalities in order to make the debugging process less error-prone and time consuming. 
 
-See [ExampleBenchmarkTest.java](https://github.com/hobbit-project/java-sdk/blob/master/src/test/java/com/agtinternational/hobbit/sdk/ExampleBenchmarkTest.java) as an example for the described operations. 
+See [ExampleBenchmarkTest.java](https://github.com/hobbit-project/java-sdk/blob/master/src/test/java/org/hobbit/sdk/ExampleBenchmarkTest.java) as an example for the described operations. 
 
 Here is the brief description of the procedure:
 
