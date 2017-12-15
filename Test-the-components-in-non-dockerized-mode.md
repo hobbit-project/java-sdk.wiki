@@ -2,7 +2,7 @@ To start debug your HOBBIT-related components (benchmarks and systems) locally y
 1. Rabbitmq container is started 
 1. Environment variables are specified 
 1. Benchmark and system are submitted components executor
-1. * Internal components of the benchmark (dataGenerator, taskGenerator, evalStorage, evalModule) are submitted to StartStopContainersReaction.
+1. Internal components of the benchmark (dataGenerator, taskGenerator, evalStorage, evalModule) are submitted to StartStopContainersReaction. *
 
 * - the point should be checked only be benchmark designers
 
