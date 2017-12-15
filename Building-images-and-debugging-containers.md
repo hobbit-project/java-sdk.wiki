@@ -1,4 +1,4 @@
-If your components demonstrate expected behavior [being executed as java codes](https://github.com/hobbit-project/java-sdk/wiki/Debug-components-as-java-code) then its time to create docker images and debug your components as docker containers (the same manner as it will be done in the online platform).
+If your components demonstrate the expected behavior [being executed as java codes](https://github.com/hobbit-project/java-sdk/wiki/Debug-components-as-java-code) then its time to create docker images and debug your components as docker containers (the same manner as them will be executed in the online platform).
 
 The SDK offers you automatic images building and containers execution functionalities in order to make the dockerizing process less error-prone and time consuming. 
 
