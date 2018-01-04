@@ -9,4 +9,4 @@ Here is the brief description of pipeline:
 1. Benchmark and system are submitted to components executor
 1. Internal components of the benchmark (dataGenerator, taskGenerator, evalStorage, evalModule) and their imageIDs are submitted to MultipleCommandsReaction (in case if source codes of the benchmark are debugging). 
 
-Once you have finished with non-dockerized debugging, then it is time to proceed to [docker images creation and debugging them in dockerized mode](https://github.com/hobbit-project/java-sdk/wiki/Test-the-components-in-dockerized-mode). 
+Once you have finished with non-dockerized debugging, then it is time to proceed to [docker images creation and debugging them in dockerized mode](https://github.com/hobbit-project/java-sdk/wiki/Building-images-and-debugging-containers). 
