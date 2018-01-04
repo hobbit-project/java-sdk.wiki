@@ -1,9 +1,9 @@
 The SDK allows you to execute your HOBBIT-related in non-dockerized mode (as java code). 
 Benchmark components do not require any SDK-specific modifications.
 
-See the components of the [DummyBenchmark](https://github.com/hobbit-project/java-sdk/tree/master/src/main/java/org/hobbit/sdk/examples/dummybenchmark) and the [ExampleBenchmarkTest.java](https://github.com/hobbit-project/java-sdk/blob/master/src/test/java/org/hobbit/sdk/ExampleBenchmarkTest.java) to start local execution/debug process. 
+See the components of the [DummyBenchmark](https://github.com/hobbit-project/java-sdk/tree/master/src/test/java/org/hobbit/sdk/dummybenchmark) and the [DummyBenchmarkTest.java](https://github.com/hobbit-project/java-sdk/blob/master/src/test/java/org/hobbit/sdk/DummyBenchmarkTest.java) to start local execution/debug process. 
 
-Here is the brief description of pipeline implemented in the ExampleBenchmarkTest.java: 
+Here is the brief description of pipeline: 
 1. Rabbitmq container is started
 1. Environment variables are specified 
 1. Benchmark and system are submitted to components executor
